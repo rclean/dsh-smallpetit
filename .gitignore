@@ -1,0 +1,7 @@
+node_modules/
+lib/
+.smoke*.mjs
+.smoke2.mjs
+*.tgz
+.npmrc
+catalog-entry.yml

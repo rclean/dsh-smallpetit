@@ -1,0 +1,63 @@
+{
+  "format": 1,
+  "title": {
+    "en": "smallpetit (星布谷地) setup helper",
+    "zh": "星布谷地辅助 · 安装与配置"
+  },
+  "description": {
+    "en": "Install, launch and configure smallpetit for Petit Planet from inside DSH.",
+    "zh": "在 DSH 里一键安装、启动并配置 smallpetit（星布谷地辅助）:不用再翻文档找选项。"
+  },
+  "metadata": {
+    "categories": {
+      "tools": {
+        "title": {
+          "en": "Tools & Capabilities",
+          "zh": "工具与能力"
+        }
+      }
+    },
+    "labels": {
+      "smallpetit": {
+        "title": {
+          "en": "smallpetit",
+          "zh": "星布谷地"
+        }
+      }
+    }
+  },
+  "plugins": [
+    {
+      "name": "dsh-smallpetit",
+      "title": {
+        "en": "smallpetit — install & configure Petit Planet helper",
+        "zh": "星布谷地辅助 — 安装与配置"
+      },
+      "description": {
+        "en": "Downloads and installs smallpetit, launches it (licence stays in the app), and edits its task options through the app's own MCP server. No game control, no licence access.",
+        "zh": "自动下载安装 smallpetit、启动它（授权页仍由软件自己处理），并通过软件自带的 MCP 修改任务选项。不操作游戏、不碰授权。"
+      },
+      "icon": "https://pub-3f8bc2f0671c4427b5e4d658a3f4ee10.r2.dev/plugins/dsh-smallpetit/icon.svg",
+      "author": "smallpetit",
+      "metadata": {
+        "category": "tools",
+        "labels": [
+          "smallpetit"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1797167370,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.1"
+          }
+        }
+      ],
+      "homepage": "https://pub-3f8bc2f0671c4427b5e4d658a3f4ee10.r2.dev/plugins/dsh-smallpetit/index.json"
+    }
+  ]
+}
